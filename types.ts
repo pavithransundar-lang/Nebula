@@ -23,10 +23,12 @@ export interface Task {
   id: string;
   title: string;
   description: string;
+  location?: string; // "Where to find"
   dueDate: string; // ISO string YYYY-MM-DD
   priority: Priority;
   category: Category;
   completed: boolean;
+  helpNeeded?: boolean; // "Ask Teacher" status
   notes: string;
   subtasks: Subtask[];
 }
